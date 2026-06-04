@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 35 60% 96%;
+  --foreground: 220 20% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 20% 15%;
+  --primary: 18 78% 45%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 35 30% 92%;
+  --muted-foreground: 220 12% 40%;
+  --accent: 204 83% 36%;
+  --accent-foreground: 0 0% 100%;
+  --border: 24 30% 82%;
+  --input: 24 30% 82%;
+  --ring: 18 78% 45%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: radial-gradient(circle at top left, #fff6ea, #f7efe5 40%, #f2e6d8 100%);
+  color: hsl(var(--foreground));
+}
